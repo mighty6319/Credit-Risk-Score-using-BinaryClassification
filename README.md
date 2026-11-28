@@ -99,10 +99,10 @@ requirements.txt  Python dependencies
 
 ## 🚀 Getting Started
 
-Install the packages used by the current notebooks:
+Use CPython 3.14.6, then install the pinned project and notebook dependencies:
 
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+python -m pip install -r requirements.txt
 ```
 
 Then open the notebooks in Jupyter or Visual Studio Code and run them in workflow order:
