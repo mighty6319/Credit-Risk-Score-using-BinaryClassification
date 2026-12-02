@@ -1,0 +1,26 @@
+project:
+  target_column: "Credit Risk"
+  positive_class: 1  # Poor/bad risk
+  negative_class: 0  # Good risk
+
+data:
+  train_features: "data/processed/X_train_processed.csv"
+  test_features: "data/processed/X_test_processed.csv"
+  train_labels: "data/processed/y_train.csv"
+  test_labels: "data/processed/y_test.csv"
+
+experiment:
+  random_state: 42
+  test_size: 0.20
+  stratified_split: true
+  decision_threshold: 0.50
+
+evaluation:
+  primary_metric: "f1"
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1
+    - roc_auc
+    - pr_auc
